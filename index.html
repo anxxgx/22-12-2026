@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0711">
+<meta name="description" content="Una pequeña historia hecha con amor.">
+<title>Para ti, mi amor</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./story.js"></script>
+</head>
+<body>
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+<main class="experience" aria-label="Una sorpresa para ti">
+<header class="topbar" id="topbar">
+  <button class="back" id="back" aria-label="Escena anterior" disabled>‹</button>
+  <div class="progress" id="progress" role="group" aria-label="Progreso de la historia"></div>
+  <button class="restart-small" id="restart-small" aria-label="Volver al principio" title="Volver al principio">↻</button>
+</header>
+<section class="scene cover" id="inicio" data-scene>
+  <div class="visual photo garden"><img src="./assets/mariposas.webp" alt="Mariposas violetas brillantes flotando entre rosas negras en la oscuridad" fetchpriority="high"><div class="photo-fade"></div></div>
+  <div class="content cover-content">
+    <span class="eyebrow">Una sorpresa para ti</span>
+    <h1 tabindex="-1">Mi bebé<br><em>hermosa.</em></h1>
+    <p>Incluso en los días difíciles, quiero regalarte una sonrisa.</p>
+    <a class="cta" href="#alacran" data-next>Comenzar la historia</a>
+  </div>
+</section>
+<section class="scene" id="alacran" data-scene>
+  <div class="visual photo danger"><img src="./assets/alacran.webp" alt="Un alacrán negro realista en una superficie oscura cerca de un dedo, sin contacto ni heridas"><div class="photo-fade"></div><div class="violet-pulse" aria-hidden="true"></div></div>
+  <div class="content">
+    <h2 tabindex="-1">¡Oye, alacrán!</h2>
+    <p>¿Qué te crees? Te metiste con la niña equivocada.</p>
+    <a class="cta" href="#rescate" data-next>¡Que llegue el rescate!</a>
+  </div>
+</section>
+<section class="scene" id="rescate" data-scene>
+  <div class="visual photo rescue"><img src="./assets/guardiana.webp" alt="Guardiana de juguete gótica con una linterna violeta iluminando la habitación"><div class="scorpion-escape" aria-hidden="true"></div><div class="photo-fade"></div><div class="magic-glow" aria-hidden="true"></div></div>
+  <div class="content rescue-content">
+    <h2 tabindex="-1">¡Fuera de aquí!</h2>
+    <blockquote>«¡No tienes el tamaño ni la fuerza para apagar la luz de la niña más fuerte, linda, inteligente y cachetona de todo este mundo!»</blockquote>
+    <a class="cta" href="#carta" data-next>Tu novia tiene algo que decirte</a>
+  </div>
+</section>
+<section class="scene letter-scene" id="carta" data-scene>
+  <div class="visual letter-art"><img src="./assets/mariposas.webp" alt="" aria-hidden="true"><div class="photo-fade"></div></div>
+  <div class="content letter">
+    <div class="ornament" aria-hidden="true">✧</div>
+    <h2 tabindex="-1">Mi bebé hermosa...</h2>
+    <p>Sé que las cosas no están saliendo del todo bien, pero recuerda disfrutar cada momento.</p>
+    <p>Tu novia te ama y te extraña demasiado, y quiere que jamás olvides que eres la niña más hermosa de todo este mundo, la más inteligente y la más cachetona.</p>
+    <a class="cta" href="#futuro" data-next>Continúa leyendo</a>
+  </div>
+</section>
+<section class="scene letter-scene" id="futuro" data-scene>
+  <div class="visual letter-art"><img src="./assets/mariposas.webp" alt="" aria-hidden="true"><div class="photo-fade"></div></div>
+  <div class="content letter">
+    <div class="ornament" aria-hidden="true">✧</div>
+    <h2 tabindex="-1">La mujer de mi vida.</h2>
+    <p>Eres la mujer de mi vida, con quien quiero un futuro y una familia.</p>
+    <p>Espero que Dios nos bendiga, porque contigo quiero envejecer, equivocarme y aprender en esta vida, pero sobre todo quiero durar el resto de mis días al lado de la mujer que me enseñó lo que es amar y ser amada.</p>
+    <p>Te amo con toda mi vida, mi alma, mi existir, mi eternidad. Te amo, te amo, cachetona hermosa.</p>
+    <a class="cta" href="#detalles" data-next>Todo lo que amo de ti</a>
+  </div>
+</section>
+<section class="scene letter-scene" id="detalles" data-scene>
+  <div class="visual letter-art"><img src="./assets/mariposas.webp" alt="" aria-hidden="true"><div class="photo-fade"></div></div>
+  <div class="content letter">
+    <div class="ornament" aria-hidden="true">♡</div>
+    <h2 tabindex="-1">Amo a esa niña...</h2>
+    <ul class="reasons">
+      <li>Amo a esa niña que ama las series y películas adaptadas de libros.</li>
+      <li>Amo a esa niña que ama a Kuromi.</li>
+      <li>Amo a esa niña que ama el morado.</li>
+      <li>Amo a esa niña que es servicial.</li>
+      <li>Amo a esa niña trabajadora.</li>
+      <li>Amo a esa niña que más de una vez ha tenido que ser fuerte, incluso estando sola.</li>
+      <li>Amo a esa niña que tiene una personalidad única.</li>
+    </ul>
+    <a class="cta" href="#final" data-next>Una última cosa</a>
+  </div>
+</section>
+<section class="scene finale" id="final" data-scene>
+  <div class="visual photo garden"><img src="./assets/mariposas.webp" alt="Mariposas moradas iluminadas flotando sobre rosas negras"><div class="photo-fade"></div></div>
+  <div class="content cover-content">
+    <h2 tabindex="-1">Mi hogar.<br><em>Mi todo.</em></h2>
+    <p>Amo a mi bebé chitita, mi hogar, mi todo.</p>
+    <p class="signature">Con amor, tu novia.</p>
+    <button class="cta heart-button" id="hearts">Recibe un abrazo de mariposas ♡</button>
+    <a class="outline" href="#inicio" data-next>Volver a vivir esta historia</a>
+  </div>
+</section>
+</main>
+</body>
+</html>
